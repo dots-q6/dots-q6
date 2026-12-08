@@ -1,11 +1,11 @@
 <div align="center">
 
-  <!-- Градиентная Хэллоуин-шапка с твоим ником -->
+  <!-- я бог -->
   <img src="https://capsule-render.vercel.app/api?type=waving&color=000000,ff5500,ffffff&height=220&section=header&text=dots-q6&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40" width="100%" />
 
   <br/>
 
-  <!-- Счётчики и статусы (все 3 белые) -->
+  <!-- я бог -->
   <p align="center">
     <img src="https://img.shields.io/badge/VIEWS-dots--q6-ffffff?style=for-the-badge&logo=github&logoColor=black&labelColor=ffffff&color=ffffff" />
     <img src="https://img.shields.io/github/followers/dots-q6?label=FOLLOWERS&style=for-the-badge&color=ffffff&logo=github&logoColor=black&labelColor=ffffff" />
@@ -16,12 +16,12 @@
 
 <br/>
 
-<!-- Оранжево-белый анимированный разделитель -->
+<!-- я бог -->
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%" height="3" />
 
 <br/>
 
-## 🎃 Programming Languages
+## 🧊 Programming Languages
 
 <p align="center">
   <a href="https://www.rust-lang.org/"><img src="https://skillicons.dev/icons?i=rust" width="60" height="60" alt="Rust" /></a>
@@ -39,7 +39,7 @@
 
 <br/>
 
-## 🕷️ Frameworks & Ecosystem
+## 🧊 Frameworks & Ecosystem
 
 <p align="center">
   <a href="https://nextjs.org/"><img src="https://skillicons.dev/icons?i=nextjs" width="60" height="60" alt="Next.js" /></a>
@@ -57,7 +57,7 @@
 
 <br/>
 
-## 🦇 DevOps, Infrastructure & Databases
+## 🧊 DevOps, Infrastructure & Databases
 
 <p align="center">
   <a href="https://www.docker.com/"><img src="https://skillicons.dev/icons?i=docker" width="60" height="60" alt="Docker" /></a>
@@ -75,7 +75,7 @@
 
 <br/>
 
-<!-- Анимированная оранжево-белая подпись на футере -->
+<!-- я бог -->
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff,ff5500,000000&height=120&section=footer" width="100%" />
